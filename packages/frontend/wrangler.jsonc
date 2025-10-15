@@ -1,0 +1,4 @@
+{
+	"name": "rightouch-app",
+	"pages_build_output_dir": "./dist"
+}
